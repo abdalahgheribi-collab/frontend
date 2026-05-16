@@ -9,19 +9,11 @@
   "type": "module",
  
   "scripts": {
- 
-   
-  "dev": "vite",
- 
-   
-  "build": "vite build",
- 
-   
-  "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
- 
-   
-  "preview": "vite preview"
- 
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "start": "nginx -g 'daemon off;' -c /app/nginx.conf"
   },
  
   "dependencies": {
